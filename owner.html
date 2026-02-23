@@ -10,17 +10,25 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="./owner.css">
 </head>
 
 <body>
-    <div class="d-flex justify-content-center align-items-center flex-column vh-100">
-        <button class="btn btn-success btn-lg" onclick="showItems()">Show Items</button>
-        <button class="btn btn-success btn-lg" onclick="addNewItem()">Add New Item</button>
-        <button class="btn btn-success btn-lg" onclick="removeItem()">Remove Item</button>
-        <button class="btn btn-success btn-lg" onclick="updateItem()">Update Item</button>
+
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="box text-center p-5 shadow rounded bg-white">
+
+      <h2 class="mb-4">لوحة التحكم (المالك)</h2>
+
+      <button class="btn btn-success btn-lg custom-btn" onclick="showItems()">Show Items</button>
+      <button class="btn btn-primary btn-lg custom-btn" onclick="addNewItem()">Add New Item</button>
+      <button class="btn btn-danger btn-lg custom-btn" onclick="removeItem()">Remove Item</button>
+      <button class="btn btn-warning btn-lg custom-btn" onclick="updateItem()">Update Item</button>
 
     </div>
-    <script src="./script.js"></script>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
 
 </html>
